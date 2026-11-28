@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | VJ CloudTech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared.css">
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>Client Portal Login</span><span>Auto-fills your consultation details</span></div></div>
+  <nav class="navbar">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-logo" aria-hidden="true"><svg viewBox="0 0 64 64" role="img"><rect x="8" y="14" width="24" height="24" rx="5"></rect><rect x="32" y="26" width="24" height="24" rx="5"></rect><path d="M32 26V20a6 6 0 0 0-6-6h-6"></path><path d="M32 38v6a6 6 0 0 1-6 6h-6"></path></svg></span>
+        <span class="brand-wordmark"><span>VJ</span><span>CLOUDTECH</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="auth-shell">
+    <div class="auth-card">
+      <h1>Sign in</h1>
+      <p class="subtitle">After login, the contact form auto-fills with your details.</p>
+      <div class="auth-demo">
+        <strong>Demo accounts</strong><br>
+        Client: demo@vjct.co.uk / demo123<br>
+        Admin: admin@vjct.co.uk / admin123
+      </div>
+      <div class="form-error" id="loginError"></div>
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input class="form-input" id="email" name="email" type="email" required autocomplete="username" value="demo@vjct.co.uk">
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input class="form-input" id="password" name="password" type="password" required autocomplete="current-password" value="demo123">
+        </div>
+        <button class="btn" type="submit" style="width:100%;margin-top:8px">Sign in</button>
+      </form>
+      <p class="form-hint" style="text-align:center;margin-top:18px">This is a lightweight client-side session for the marketing site. Production SSO can be added later.</p>
+    </div>
+  </div>
+
+  <footer class="footer">© 2026 VJ CloudTech</footer>
+  <script src="main.js"></script>
+</body>
+</html>
